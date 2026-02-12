@@ -1,0 +1,17 @@
+# Docker
+.docker/
+.dockerignore
+
+# Shared files
+shared/
+
+# System files
+.DS_Store
+*~
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
